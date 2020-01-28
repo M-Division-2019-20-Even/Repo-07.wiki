@@ -1,3 +1,50 @@
+# INTRODUCTION
+  Today robots are widely used in many fields and disciplines.A robot is a machine, especially one programmable by a computer,capable of carrying out a complex series of actions automatically.Robots can be guided by an external control device or the control may be embedded within.Robots may be constructed to take on human form but most robots are machines designed to perform a task with no regard to how they look.
+# Pertinent information
+Robots are also contributing in field of art and painting even 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Gathering pertinent information 
 |Sl.no|Electronics|Mechanical|Mechanism/Working principle identified|Links|
 |-    |  -  |-         |-                                     |  -   |
