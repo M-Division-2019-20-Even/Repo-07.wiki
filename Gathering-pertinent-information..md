@@ -16,4 +16,18 @@ Carrom playing robot is a machine which plays the carrom robot game according to
 |5|Arduino MEGA 2560||linking various electrical and mechanical system |https://www.instructables.com/id/Arduino-Pick-N-Place-Android-Robot/|
 
 
+These are the links about various projects on carrom robot
+
+https://youtu.be/TM86_SEcwNo
+
+
+https://youtu.be/Rk3Jb1y9VA8
+
+https://www.youtube.com/watch?v=jHkRSSSksBA
+
+https://www.youtube.com/watch?v=18IkxVzs_Zk
+
+
+
+
 
