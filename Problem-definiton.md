@@ -25,15 +25,12 @@ Need statement : A carrom playing robot has been required for the user for playi
 * It should be user-friendly.
  
 ## Functions
-* Holding the  striker.
-
-* Directing the coins towards the pocket.
 
 * Movement of robot on the either side of the board.
 
-* Striking the striker with varying forces according to the position of coins.
+* Striking the coins.
 ## Constraints
-* The length of the board must be 100cm.
+* The size of the board must be 74cm.
 
 * Carrom robot should be delivered before 16-weeks.
 
