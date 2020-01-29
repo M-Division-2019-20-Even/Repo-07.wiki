@@ -13,6 +13,7 @@ Carrom playing robot is a machine which plays the carrom robot game according to
 |2|Sensorless force control||We can have a compliant end effector for which the relation between displacement and force is well known.Instead of controlling the force,the position trajectory is programming to control the information of the tool in order to match the desired applied force|https://www.youtube.com/watch?v=XYxBcrnqUcY|
 |3|Capacitive /inductive sensors||Inductive sensors use the principle of electromagnetic induction to detect objects,it bifarcates metals and non metals. Capacitive sensors work by measuring changes in the electrical property and capacitance.|https://www.youtube.com/watch?v=K7xoV9EhYDg| 
 |4|micro-controller|Servo motor|The principle of motion of robotic arm is to control rotation of servo motor using a voltage divider through variable resistor.|https://www.youtube.com/watch?v=jKT4H0bstH8|
+|5|Arduino MEGA 2560||linking various electrical and mechanical system |https://www.instructables.com/id/Arduino-Pick-N-Place-Android-Robot/|
 
 
 
