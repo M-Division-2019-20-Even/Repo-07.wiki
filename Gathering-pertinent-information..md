@@ -1,6 +1,7 @@
 # INTRODUCTION
   Today robots are widely used in many fields and disciplines.A robot is a machine, especially one programmable by a computer,capable of carrying out a complex series of actions automatically.Robots can be guided by an external control device or the control may be embedded within.Robots may be constructed to take on human form but most robots are machines designed to perform a task with no regard to how they look.
-       Robots are also contributing in field of art and painting even one among those is carrom robot which can be used to play carrom .And it is designed by program with basic rules and even technical rules. Carrom is a cue sport based tabletop game of indian origin .
+Robots are actually machines,capable of carrying out a complex series of actions automatically .They are improving everyday and their abilities in the coming years will be greately evolved compared to today.Robots are also contributing in field of art and painting and used everywhere from domestic,health care to mining,military,space missions,research etc and even one among those is carrom robot which can be used to play carrom .And it is designed by program with basic rules and even technical rules. Carrom is a cue sport based tabletop game of indian origin .
+
 
 # Gathering pertinent information 
 |Sl.no|Electronics|Mechanical|Mechanism/Working principle identified|Links|
