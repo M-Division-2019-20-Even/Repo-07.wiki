@@ -15,6 +15,24 @@ Carrom playing robot is a machine which plays the carrom robot game according to
 |4|micro-controller|Servo motor|The principle of motion of robotic arm is to control rotation of servo motor using a voltage divider through variable resistor.|https://www.youtube.com/watch?v=jKT4H0bstH8|
 |5|Arduino MEGA 2560||linking various electrical and mechanical system |https://www.instructables.com/id/Arduino-Pick-N-Place-Android-Robot/|
 
+1.
+![](https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRN0i5yZB1501gmAd2FxjQrQSOplDBu-C6rYFuDSj5qgn8M5s1_u5fwQQNEawbOx0U8ooCh5N0TfmIEaxrgFFwUvBM8hS9i47JlJOpFMeRWDhzaFiAAUPahxA&usqp=CAc)
+         DC MOTOR.
+
+
+![](https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR5qQ2d41Bnmjdvm4YijmbZWa0zZYDGCXdzNi2IXdoq4yTt_t9-l28O6Uv5tchg9QdKQyhEOspRi8nDKu7JFf4otS8jBuqCrRVTIjfZCVLEUYqZYR9DiLHQpg&usqp=CAc)
+         ARDUINO MEGA.
+
+![](https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcScRYLFzqewZa3up398g4r9BVy1hJTALVXgr1_T3X4qg5KYDsd5knvkbIctEFSwbWNm9qgDupw1H_RJAIGM6CH_jxqKogL4ozbQQjVnCEaUTgjJdgjZo62X8A&usqp=CAc)
+         MICRO CONTROLLER.
+
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF5oP6LRKZWrs2p7qqfW3YqMwdHNOGPG_n8UUfV7k73nuPk1t29g&s)
+                    CAPACITIVE SENSORS.
+
+![](https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQiycmJb1sDWtwV_CdO9_D8LOwUoJhqGSDLAaGo66e4ePRqm5Uk7SyanVmMKfW-d_7B0JUWaCSdZ2p0nUE3pAn9t7qE0M6tBH3AadCLQIs1jVmC7njkJqo3Zg&usqp=CAc)
+                       SERVO MOTOR.
+
 
 These are the links about various projects on carrom robot
 
