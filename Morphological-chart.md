@@ -1,3 +1,4 @@
 # Morphological chart
 
-![](file:///C:/Users/suprita/Desktop/exploration.png)
+
+[[file:///C:/exploration.png]]
