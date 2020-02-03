@@ -20,6 +20,26 @@
 
 ### Identified and prioritised objectives :
 
+1. Semi-automatic working of robot.
+
+ 2. It must be user friendly.
+
+ 3. It must be rigid and stable.
+
+ 4. It must be manufactured at low cost.
+
+### Weightage for the objectives : 
+|objectives|Weightage|
+|-|-|
+|Semi-automatic working|8|
+|User friendly|7|
+|Rigid and stable|5|
+|Low cost|3|
+## PUGH Chart :
+
+|Objectives|Weightage|Design|Design|Design|Design|
+|-|-|-|-|-|-|
+
 
 
 
