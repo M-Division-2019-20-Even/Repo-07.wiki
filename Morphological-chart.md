@@ -1,4 +1,5 @@
+
 # Morphological chart
 
+[[![](file:///C:/exploration.png)]]
 
-[[file:///C:/exploration.png]]
