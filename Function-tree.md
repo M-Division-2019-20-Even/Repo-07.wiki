@@ -1,1 +1,1 @@
-# Morphological tree.
+# Function tree.
