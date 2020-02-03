@@ -33,13 +33,21 @@
 |-|-|
 |Semi-automatic working|8|
 |User friendly|7|
-|Rigid and stable|5|
-|Low cost|3|
+|Rigid and stable|6|
+|Low cost|4|
 ## PUGH Chart :
 
-|Objectives|Weightage|Design|Design|Design|Design|
+|Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 |-|-|-|-|-|-|
+|Semi-automatic working|8|Datum|+|+|0|
+|User friendly|7|Datum|+|+|+|
+|Rigid and Stable|6|Datum|++|+|0|
+|Low cost|4|Datum|0|-|-|
+|+Score|   |Datum|27|21|7|
+|-Score|   |Datum|0|-4|-4|
+|Total|    |Datum|27|17|3|
 
+The basic concept selected is : Design 2
 
 
 
