@@ -25,7 +25,7 @@ Need statement : A carrom playing robot has been required for the user for playi
 * It should be user-friendly.
  
 ## Functions
-* Sensing the coins.
+* Setting the angular direction. 
 
 * Movement of robot on the either side of the board.
 
