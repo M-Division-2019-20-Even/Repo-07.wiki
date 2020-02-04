@@ -36,7 +36,7 @@ Need statement : A carrom playing robot has been required for the user for playi
 
 ## Constraints
 
-* The size of the board must be 74cm.
+* The robot must be manufactured within the budget of 3000. 
 
 * Carrom robot should be delivered before 16-weeks.
 
