@@ -44,7 +44,7 @@ Need statement : A carrom playing robot has been required for the user for playi
 
 # Problem definition : 
 Design a carrom bot which has semi-automatic working and manufactured at low cost and should be stable and rigid,
-which can accept input from the user and move accordingly.It should be able sense pockets in the board and strike the coins.The dimensions of the board must be 74 cm of length.It should function for 2-3 hours continuously.This must be manufactured before 10-weeks. 
+which can accept input from the user and move accordingly.It should be able sense coins in the board and strike the coins.The dimensions of the board must be 74 cm of length.It should function for 2-3 hours continuously.This must be manufactured before 10-weeks. 
  
 
 
