@@ -15,7 +15,7 @@
 
 ## Design Model 4 : 
 
-![Design Model 4](https://github.com/M-Division-2019-20-Even/Repo-07/blob/master/IMG-20200203-WA0016.jpg?raw=true)
+![exploration](https://user-images.githubusercontent.com/59869051/73952855-8c055a00-4925-11ea-9eda-4571473a5bd3.jpg)
 
 
 ### Identified and prioritised objectives :
