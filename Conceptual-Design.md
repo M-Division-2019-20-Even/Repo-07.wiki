@@ -2,8 +2,6 @@
 
 ## Design Model 1 :
 
-
-![Concept Design - 1]https://github.com/M-Division-2019-20-Even/Repo-07/blob/master/design.jfif
 ## Design Model 2 :
 
 ![Design Model 2](https://github.com/M-Division-2019-20-Even/Repo-07/blob/master/IMG_20200203_201224%5B1%5D.jpg?raw=true)
