@@ -13,7 +13,9 @@
 | 3      | Foam Sheets      | polystyrene                                 | Tough                                                               | 2                 | Cutting and Bending            |
 | 4      | Cylindrical Pipe |                                             |                                                                     | 1                 | Cutting and Bending            |
 | 5      | Relay Module     | --------------                              | This is a 5V, 10A 2-Channel Relay interface board                   | 3                 | ---------                      |
-| 6      | Battery          | ------------                                | 5v                                                                  | 1                 | ----------                     |
-|        |                  |                                             |                                                                     |                   |                                |
-|        |                  |                                             |                                                                     |                   |                                |
-|        |                  |                                             |                                                                     |                   |                                |
+| 6      | Battery          | ------------                                | 5v                                                                  
+
+## Circuit diagram
+
+
+
