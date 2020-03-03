@@ -20,4 +20,4 @@
 ![Circuitdiagram](https://github.com/M-Division-2019-20-Even/Repo-07/blob/master/IMG-20200219-WA0002%20(2).jpg?raw=true)
 
 ## FLOW CHART
-![FLOWCHART](https://github.com/M-Division-2019-20-Even/Repo-07/blob/master/Screenshot%20(8).png?raw=true)
+![Screenshot (8)](https://user-images.githubusercontent.com/59869051/75778954-c7594400-5d7e-11ea-909c-36595ec2e478.png)
