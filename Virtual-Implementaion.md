@@ -21,3 +21,8 @@
 
 ## FLOW CHART
 ![Screenshot (8)](https://user-images.githubusercontent.com/59869051/75778954-c7594400-5d7e-11ea-909c-36595ec2e478.png)
+
+
+# Image of 3D modeling of each subsystem and assembly of the entire system.
+
+1.SUBSYSTEM 1(Movement of bot)
