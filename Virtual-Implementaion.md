@@ -25,4 +25,14 @@
 
 # Image of 3D modeling of each subsystem and assembly of the entire system.
 
-1.SUBSYSTEM 1(Movement of bot)
+## 1.SUBSYSTEM 1(Movement of bot)
+![](https://github.com/M-Division-2019-20-Even/Repo-07/blob/master/ss1.jfif)
+
+## 2.SUBSYSTEM 2(Angular movement of bot)
+![](https://github.com/M-Division-2019-20-Even/Repo-07/blob/master/ss2.jfif)
+
+## 3.SUBSYSTEM 3(Striking of bot)
+![](https://github.com/M-Division-2019-20-Even/Repo-07/blob/master/ss3.jfif)
+
+## 4.ASSEMBLY OF SUBSYSTEMS
+![](https://github.com/M-Division-2019-20-Even/Repo-07/blob/master/assemly.jfif)
