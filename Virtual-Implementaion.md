@@ -51,4 +51,4 @@
 
 |Actuator used|Quantity of motor used | Batteries required |Specifications |Duration upto which battery supplies energy|
 |-|-|-|-|-|
-|DC Motor |3| |5Ah with 12V |1.66 hrs | 
+|DC Motor |3| 1|5Ah with 12V |1.66 hrs | 
