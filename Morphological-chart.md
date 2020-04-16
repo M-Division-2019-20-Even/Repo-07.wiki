@@ -1,4 +1,5 @@
 
 # MORPHOLOGICAL CHART.
 
-![Screenshot (6)exp](https://user-images.githubusercontent.com/59869051/73856997-4761bc00-485c-11ea-9acc-9177c149419c.jpg)
+
+![Screenshot (5)](https://user-images.githubusercontent.com/59869051/79477447-d727a180-8027-11ea-96e7-d5019d2d9926.png)
