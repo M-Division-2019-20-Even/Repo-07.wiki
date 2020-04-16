@@ -52,3 +52,5 @@
 |Actuator used|Quantity of motor used | Batteries required |Specifications |Duration upto which battery supplies energy|
 |-|-|-|-|-|
 |DC Motor |3| 1|5Ah with 12V |1.66 hrs | 
+
+![](https://github.com/M-Division-2019-20-Even/Repo-07/blob/master/WhatsApp%20Image%202020-04-15%20at%2011.59.15%20PM.jpeg)
