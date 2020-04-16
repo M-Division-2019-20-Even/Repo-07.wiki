@@ -54,4 +54,4 @@
 |DC Motor |3| 1|5Ah with 12V |5.5 hrs| 
 
 ### Using formula we get
-5Ah/(0.3*10)=5.5hrs
+5Ah/(0.3A*3)=5.5hrs(FOR 3 MOTORS)
